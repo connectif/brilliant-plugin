@@ -1,0 +1,25 @@
+{
+  "name": "brilliant",
+  "displayName": "Brilliant",
+  "version": "0.1.0",
+  "description": "Run your Brilliant store assistant from your AI client: improve its knowledge, read what shoppers ask, report metrics, grow adoption and match the widget to your brand.",
+  "author": {
+    "name": "Connectif",
+    "url": "https://getbrilliant.ai"
+  },
+  "homepage": "https://getbrilliant.ai",
+  "repository": "https://github.com/connectif/brilliant-plugin",
+  "license": "MIT",
+  "keywords": [
+    "brilliant",
+    "shopify",
+    "ecommerce",
+    "shopping-assistant",
+    "mcp",
+    "connectif"
+  ],
+  "icon": "./assets/logo.png",
+  "privacyPolicyUrl": "https://getbrilliant.ai/privacy-policy/",
+  "termsOfServiceUrl": "https://getbrilliant.ai/terms-of-service/",
+  "supportUrl": "https://getbrilliant.ai/contact/"
+}

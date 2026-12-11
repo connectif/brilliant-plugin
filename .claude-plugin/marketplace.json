@@ -1,0 +1,15 @@
+{
+  "name": "brilliant",
+  "description": "Brilliant, the AI shopping assistant for Shopify stores, as a plugin.",
+  "owner": {
+    "name": "Connectif",
+    "url": "https://connectif.ai"
+  },
+  "plugins": [
+    {
+      "name": "brilliant",
+      "source": "./",
+      "description": "Run your Brilliant store assistant from your AI client: knowledge, shopper questions, metrics, adoption and brand match."
+    }
+  ]
+}

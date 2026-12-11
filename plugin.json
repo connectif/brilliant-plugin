@@ -1,0 +1,45 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "brilliant",
+  "version": "0.1.0",
+  "description": "Run your Brilliant store assistant from your AI client: improve its knowledge, read what shoppers ask, report metrics, grow adoption and match the widget to your brand.",
+  "author": {
+    "name": "Connectif",
+    "url": "https://getbrilliant.ai"
+  },
+  "homepage": "https://getbrilliant.ai",
+  "repository": "https://github.com/connectif/brilliant-plugin",
+  "license": "MIT",
+  "keywords": [
+    "brilliant",
+    "shopify",
+    "ecommerce",
+    "shopping-assistant",
+    "mcp",
+    "connectif"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Brilliant",
+        "shortDescription": "Manage your Brilliant shopping assistant",
+        "longDescription": "Improve the knowledge of your Brilliant store assistant, see what shoppers ask, get metric reports, grow adoption and match the widget to your brand.",
+        "developerName": "Connectif",
+        "category": "Productivity",
+        "capabilities": [
+          "Read",
+          "Write"
+        ],
+        "defaultPrompt": [
+          "What can the store assistant not answer? Draft the knowledge to add.",
+          "Dame un informe de métricas de Brilliant del último mes."
+        ],
+        "websiteURL": "https://getbrilliant.ai",
+        "privacyPolicyURL": "https://getbrilliant.ai/privacy-policy/",
+        "termsOfServiceURL": "https://getbrilliant.ai/terms-of-service/",
+        "composerIcon": "./assets/icon.png",
+        "logo": "./assets/logo.png"
+      }
+    }
+  }
+}
