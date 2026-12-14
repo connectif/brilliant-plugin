@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "brilliant",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Run your Brilliant store assistant from your AI client: improve its knowledge, read what shoppers ask, report metrics, grow adoption and match the widget to your brand.",
   "author": {
     "name": "Connectif",

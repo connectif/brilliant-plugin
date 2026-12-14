@@ -1,7 +1,7 @@
 {
   "name": "brilliant",
   "displayName": "Brilliant",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "Run your Brilliant store assistant from your AI client: improve its knowledge, read what shoppers ask, report metrics, grow adoption and match the widget to your brand.",
   "author": {
     "name": "Connectif",
@@ -17,9 +17,5 @@
     "shopping-assistant",
     "mcp",
     "connectif"
-  ],
-  "icon": "./assets/logo.png",
-  "privacyPolicyUrl": "https://getbrilliant.ai/privacy-policy/",
-  "termsOfServiceUrl": "https://getbrilliant.ai/terms-of-service/",
-  "supportUrl": "https://getbrilliant.ai/contact/"
+  ]
 }
