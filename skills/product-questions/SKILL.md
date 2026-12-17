@@ -1,6 +1,6 @@
 ---
 name: product-questions
-description: Reports which products shoppers ask the Brilliant store assistant about most and what they ask, grouped by theme, with what shoppers do afterwards. Use when the merchant wants to know what customers ask about products. Spanish - "qué productos preguntan más", "qué preguntan los clientes", "productos más consultados", "informe de preguntas por producto". English - "which products do shoppers ask about", "what do customers ask", "most asked products", "product questions report".
+description: Reports which products shoppers ask the Brilliant store assistant about most and what they ask, grouped by theme, with what shoppers do afterwards. Use whenever the merchant wants to know what customers ask about products, even if the same message also asks for a change to the store such as adding knowledge. Spanish - "qué productos preguntan más", "qué preguntan los clientes", "productos más consultados", "informe de preguntas por producto". English - "which products do shoppers ask about", "what do customers ask", "most asked products", "product questions report".
 ---
 
 # Product questions report

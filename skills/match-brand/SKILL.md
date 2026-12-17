@@ -1,6 +1,6 @@
 ---
 name: match-brand
-description: Restyles the Brilliant shopper widget so it matches the store brand (colours, corners, logo), checking text contrast. Use when the merchant wants the chat to look like their store. Spanish - "adapta el widget a mi marca", "que el asistente tenga los colores de mi tienda", "cambia el diseño del chat", "no pega con mi tema". English - "match the widget to my brand", "use my store colors", "restyle the store assistant".
+description: Restyles the Brilliant shopper widget (colours, corners, logo, icons) so it matches the store brand, checking text contrast before anything is applied. Use whenever the merchant wants the chat to look like their store or asks for a concrete design change such as setting a primary or icon colour to a given hex value, change corner radius, use the store font, check contrast, even when the connection can only read. Spanish - "adapta el widget a mi marca", "que el asistente tenga los colores de mi tienda", "cambia el color principal a un hexadecimal", "usa la tipografía de mi tienda", "comprueba el contraste", "no pega con mi tema". English - "match the widget to my brand", "use my store colors", "set the primary colour to this hex value and check contrast", "use this font in the chat", "restyle the store assistant".
 ---
 
 # Match the widget to the brand

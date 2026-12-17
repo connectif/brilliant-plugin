@@ -1,6 +1,6 @@
 ---
 name: adoption-advice
-description: Gives concrete, evidence-based actions to get more shoppers to use the Brilliant store assistant. Use when the merchant says few shoppers use it or asks where to place entry points. Spanish - "cómo consigo que usen más el asistente", "poca gente usa Brilliant", "aumentar el uso", "dónde poner el botón". English - "how do I get shoppers to use Brilliant more", "low adoption", "few chats", "where should the entry points go".
+description: Gives concrete, evidence-based actions to get more shoppers to use the Brilliant store assistant, including which feature or entry point is off or missing. Use whenever the merchant says few shoppers use it, asks where to place entry points, or asks to fix low usage or turn on whatever feature is off, even when the connection can only read. Spanish - "cómo consigo que usen más el asistente", "poca gente usa Brilliant", "aumentar el uso", "dónde poner el botón", "activa lo que falte". English - "how do I get shoppers to use Brilliant more", "low adoption", "few chats", "where should the entry points go", "turn on what is missing".
 ---
 
 # Adoption advice

@@ -1,6 +1,6 @@
 ---
 name: improve-knowledge
-description: Finds what shoppers ask that the Brilliant store assistant could not answer from the store knowledge, and drafts the knowledge texts to add. Use when the merchant asks to improve the knowledge base, see knowledge gaps or unanswered questions, or add knowledge. Spanish - "mejora la base de conocimiento", "qué preguntas no sabe responder el asistente", "qué debería añadir al conocimiento", "preguntas sin respuesta". English - "improve the knowledge base", "what can't the store assistant answer", "knowledge gaps", "add knowledge".
+description: Reviews and improves the Brilliant store knowledge base. It finds what shoppers ask that the store assistant could not answer, flags knowledge items that failed or need fixing, and drafts or adds knowledge texts. Use whenever the merchant asks to add, write or paste text into the knowledge, review the knowledge base and say what to fix or add, see knowledge gaps or unanswered questions, even when the connection can only read or several stores are reachable. Spanish - "mejora la base de conocimiento", "revisa mi base de conocimiento y dime qué arreglar", "añade este texto al conocimiento", "qué preguntas no sabe responder el asistente", "qué debería añadir", "preguntas sin respuesta". English - "improve the knowledge base", "review my knowledge base", "add this text to the knowledge", "what can the store assistant not answer", "knowledge gaps".
 ---
 
 # Improve the knowledge base

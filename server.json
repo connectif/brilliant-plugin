@@ -4,7 +4,7 @@
   "title": "Brilliant",
   "description": "Manage your Brilliant AI shopping assistant for Shopify: knowledge, chats, metrics, design.",
   "repository": { "url": "https://github.com/connectif/brilliant-plugin", "source": "github" },
-  "version": "0.1.1",
+  "version": "0.1.2",
   "remotes": [
     { "type": "streamable-http", "url": "https://brilliant-mcp.connectif.cloud/mcp" }
   ]
