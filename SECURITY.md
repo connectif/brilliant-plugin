@@ -6,7 +6,7 @@ Email **dpo@getbrilliant.ai** with the subject "Security report". Do not open a 
 
 Please include:
 
-- what is affected: this plugin, the MCP server at `https://brilliant-mcp.connectif.cloud/mcp`, its OAuth sign-in or the Brilliant app;
+- what is affected: this plugin, the MCP server at `https://mcp.getbrilliant.ai/mcp`, its OAuth sign-in or the Brilliant app;
 - the steps to reproduce it and what an attacker could do with it;
 - your name or handle if you want to be credited.
 

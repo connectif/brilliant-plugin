@@ -2,7 +2,7 @@
   "mcpServers": {
     "brilliant": {
       "type": "http",
-      "url": "https://brilliant-mcp.connectif.cloud/mcp"
+      "url": "https://mcp.getbrilliant.ai/mcp"
     }
   }
 }

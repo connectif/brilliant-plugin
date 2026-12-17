@@ -3,13 +3,13 @@
   "mcpServers": {
     "brilliant": {
       "type": "streamable-http",
-      "url": "https://brilliant-mcp.connectif.cloud/mcp",
+      "url": "https://mcp.getbrilliant.ai/mcp",
       "extensions": {
         "com.openai": {
           "auth": {
             "type": "oauth",
             "authorizationUrl": "https://app.getbrilliant.ai/oauth/authorize",
-            "tokenUrl": "https://brilliant-private-api-beta.connectif.cloud/oauth/token",
+            "tokenUrl": "https://api.getbrilliant.ai/oauth/token",
             "client": {
               "mode": "cimd"
             }

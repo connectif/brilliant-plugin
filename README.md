@@ -16,7 +16,7 @@ Skills follow the [Agent Skills](https://agentskills.io) standard and work in an
 
 ## MCP server
 
-`https://brilliant-mcp.connectif.cloud/mcp` (Streamable HTTP). You sign in with your Brilliant account through OAuth the first time a tool is used. No API keys or environment variables are needed.
+`https://mcp.getbrilliant.ai/mcp` (Streamable HTTP). You sign in with your Brilliant account through OAuth the first time a tool is used. No API keys or environment variables are needed.
 
 ## Install
 
