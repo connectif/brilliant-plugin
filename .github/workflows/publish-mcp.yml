@@ -11,25 +11,32 @@ permissions:
 jobs:
   publish:
     runs-on: ubuntu-latest
-    env:
-      MCP_PUBLISHER_VERSION: v1.8.24
-      MCP_PUBLISHER_SHA256: 6755b59d59dd0504b130b5d77bbbd7f21ba00f403d6cad035d478b64548a5bad
     steps:
       - name: Checkout (actions/checkout v7.0.1)
         uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1
 
-      - name: Download mcp-publisher (v1.8.24, linux amd64)
-        run: |
-          set -euo pipefail
-          archive="mcp-publisher_linux_amd64.tar.gz"
-          curl --fail --location --silent --show-error --output "$archive" \
-            "https://github.com/modelcontextprotocol/registry/releases/download/${MCP_PUBLISHER_VERSION}/${archive}"
-          echo "${MCP_PUBLISHER_SHA256}  ${archive}" | sha256sum --check
-          tar xzf "$archive" mcp-publisher
-          rm -f "$archive"
-
-      - name: Authenticate to MCP Registry
-        run: ./mcp-publisher login github-oidc
-
-      - name: Publish server to MCP Registry
-        run: ./mcp-publisher publish
+      - name: Publish server.json to the MCP Registry (actions/github-script v9.0.0)
+        uses: actions/github-script@3a2844b7e9c422d3c10d287c895573f7108da1b3
+        with:
+          script: |
+            const fs = require('node:fs')
+            const registry = 'https://registry.modelcontextprotocol.io'
+            const send = async (path, body, headers = {}) => {
+              const response = await fetch(`${registry}${path}`, {
+                method: 'POST',
+                headers: { 'Content-Type': 'application/json', ...headers },
+                body
+              })
+              const text = await response.text()
+              if (!response.ok) {
+                throw new Error(`${path} answered ${response.status}: ${text}`)
+              }
+              return JSON.parse(text)
+            }
+            const identity = await core.getIDToken('mcp-registry')
+            const session = await send('/v0/auth/github-oidc', JSON.stringify({ oidc_token: identity }))
+            core.setSecret(session.registry_token)
+            const published = await send('/v0/publish', fs.readFileSync('server.json', 'utf8'), {
+              Authorization: `Bearer ${session.registry_token}`
+            })
+            core.info(`Published ${published.server.name} ${published.server.version}`)
