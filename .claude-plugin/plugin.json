@@ -1,7 +1,6 @@
 {
   "name": "brilliant",
-  "displayName": "Brilliant",
-  "version": "0.1.6",
+  "version": "0.1.7",
   "description": "Run your Brilliant store assistant from your AI client: improve its knowledge, read what shoppers ask, report metrics, grow adoption and match the widget to your brand.",
   "author": {
     "name": "Connectif",
