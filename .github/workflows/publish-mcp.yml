@@ -33,7 +33,7 @@ jobs:
               }
               return JSON.parse(text)
             }
-            const identity = await core.getIDToken('mcp-registry')
+            const identity = await core.getIDToken(registry)
             const session = await send('/v0/auth/github-oidc', JSON.stringify({ oidc_token: identity }))
             core.setSecret(session.registry_token)
             const published = await send('/v0/publish', fs.readFileSync('server.json', 'utf8'), {
