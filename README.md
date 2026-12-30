@@ -16,28 +16,22 @@ Skills follow the [Agent Skills](https://agentskills.io) standard and work in an
 
 ## MCP server
 
-`https://mcp.getbrilliant.ai/mcp` (Streamable HTTP). You sign in with your Brilliant account through OAuth the first time a tool is used. There is nothing else to set up.
-
-## Where to get it
-
-- **Claude, ChatGPT and Codex:** add Brilliant from the plugin directory of your client.
-- **Any MCP client:** add the server address above. The skills are in the `skills` folder, for clients that support Agent Skills.
-- **MCP Registry:** listed as `io.github.connectif/brilliant`.
+The plugin connects to the [Brilliant server](https://mcp.getbrilliant.ai/mcp). You sign in with your Brilliant account the first time a tool is used. There is nothing else to set up.
 
 ## What it reaches
 
 Only the stores your Brilliant account can access. It reads the account and plan limits, shopper chats (messages are masked), questions, knowledge, analytics, widget design and help center articles. It changes a store only when you approve the exact change, and only if your connection allows writes: add knowledge texts, update features, design and behavior. With a read-only connection it tells you what to change in the Brilliant backoffice.
 
-The plugin adds no program to your computer: the skills are instructions in Markdown, and every request goes to the MCP server above. A connection lasts at most 90 days, and you approve each one on a Brilliant page.
+The plugin runs nothing on your computer: the skills are written instructions, and every request goes to the Brilliant server above. A connection lasts at most 90 days, and you approve each one on a Brilliant page.
 
 ## Privacy, support and security
 
-- Help: https://support.connectif.ai/hc/en-us/articles/24049615261596-Frequently-Asked-Questions-about-Brilliant-FAQs
-- Privacy policy: https://getbrilliant.ai/privacy-policy/
-- Terms of service: https://getbrilliant.ai/terms-of-service/
-- Support: https://getbrilliant.ai/contact/
-- Security reports: see [SECURITY.md](SECURITY.md)
+- [Frequently asked questions](https://support.connectif.ai/hc/en-us/articles/24049615261596-Frequently-Asked-Questions-about-Brilliant-FAQs)
+- [Privacy policy](https://getbrilliant.ai/privacy-policy/)
+- [Terms of service](https://getbrilliant.ai/terms-of-service/)
+- [Support](https://getbrilliant.ai/contact/)
+- [Security reports](SECURITY.md)
 
 ## License
 
-MIT, see [LICENSE](LICENSE).
+[MIT](LICENSE).
