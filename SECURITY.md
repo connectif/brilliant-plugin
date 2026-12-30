@@ -6,7 +6,7 @@ Email **dpo@getbrilliant.ai** with the subject "Security report". Do not open a 
 
 Please include:
 
-- what is affected: this plugin, the MCP server at `https://mcp.getbrilliant.ai/mcp`, its OAuth sign-in or the Brilliant app;
+- what is affected: this plugin, the Brilliant MCP server, its sign-in or the Brilliant app;
 - the steps to reproduce it and what an attacker could do with it;
 - your name or handle if you want to be credited.
 
@@ -14,8 +14,8 @@ We confirm receipt within 3 working days and tell you what we will do within 10 
 
 ## Scope
 
-- The skills and manifests in this repository.
-- The Brilliant MCP server and its OAuth endpoints.
+- The skills and the rest of this plugin.
+- The Brilliant MCP server and its sign-in.
 
 Testing must only use stores and accounts you own. Do not read, change or delete data of other merchants or shoppers, and do not run load or denial-of-service tests.
 
