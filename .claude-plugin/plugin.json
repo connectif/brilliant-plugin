@@ -1,11 +1,12 @@
 {
   "name": "brilliant",
-  "version": "0.1.9",
+  "version": "0.1.10",
   "description": "Run your Brilliant store assistant from your AI client: improve its knowledge, read what shoppers ask, report metrics, grow adoption and match the widget to your brand.",
   "author": {
     "name": "Connectif",
     "url": "https://getbrilliant.ai"
   },
+  "icon": "./.claude-plugin/icon.png",
   "homepage": "https://getbrilliant.ai",
   "repository": "https://github.com/connectif/brilliant-plugin",
   "license": "MIT",
